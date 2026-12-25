@@ -1,5 +1,14 @@
 [
     {
+        "date_scraping": "25/12/2026 @ 20:00",
+        "date_scraping1": "25/12/2026 @ 20:00",
+        "date": "25/12/2026",
+        "heure": "20:00",
+        "recompense": "Coins gratuits",
+        "lienurl": "https://join.domino-dreams.com/fb?key=rbVBwDBCQLJ&d10x_link_id=cdnijbgVq2612&af_sub5=d10xlidaf_cdnijbgVq2612&adj_d10x_link_id=cdnijbgVq2612",
+        "badge": "NEW"
+    },
+    {
         "date_scraping": "25/12/2026 @ 16:00",
         "date_scraping1": "25/12/2026 @ 16:00",
         "date": "25/12/2026",
@@ -15,7 +24,7 @@
         "heure": "14:00",
         "recompense": "Coins gratuits",
         "lienurl": "https://bit.ly/4lpeQk1",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "25/12/2026 @ 14:00",
@@ -24,7 +33,7 @@
         "heure": "14:00",
         "recompense": "Coins gratuits",
         "lienurl": "https://join.domino-dreams.com/dynamo?key=rpgJClSYLKY",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "24/12/2026 @ 18:00",
